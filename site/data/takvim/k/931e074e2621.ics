@@ -2289,13 +2289,13 @@ LOCATION:Çevrimiçi
 DESCRIPTION:Ortak Dersler Bölümü
 END:VEVENT
 BEGIN:VEVENT
-UID:a1d898edbf987d0d@ctf-pratik
+UID:9e1b070d358a202d@ctf-pratik
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Istanbul:20261223T090000
 DTEND;TZID=Europe/Istanbul:20261223T094000
-SUMMARY:Radyasyonun Hücre Düzeyindeki Etki Mekanizması
+SUMMARY:Hücre Farklılaşmasının Moleküler Temeli
 LOCATION:EKU
-DESCRIPTION:Biyofizik\, Devrim Sarıbal
+DESCRIPTION:Tıbbi Biyoloji\, Ayşe Nur Buyru
 END:VEVENT
 BEGIN:VEVENT
 UID:36ff868737ed522a@ctf-pratik
@@ -2441,13 +2441,13 @@ LOCATION:EKU
 DESCRIPTION:Biyofizik\, Semra Özdemir
 END:VEVENT
 BEGIN:VEVENT
-UID:ebd726de0c946740@ctf-pratik
+UID:66ddfbd26fba7590@ctf-pratik
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Istanbul:20261229T090000
 DTEND;TZID=Europe/Istanbul:20261229T094000
-SUMMARY:Hücre Farklılaşmasının Moleküler Temeli
+SUMMARY:Radyasyonun Hücre Düzeyindeki Etki Mekanizması
 LOCATION:EKU
-DESCRIPTION:Tıbbi Biyoloji\, Ayşe Nur Buyru
+DESCRIPTION:Biyofizik\, Devrim Sarıbal
 END:VEVENT
 BEGIN:VEVENT
 UID:ea5b5398fe5ea8a1@ctf-pratik
