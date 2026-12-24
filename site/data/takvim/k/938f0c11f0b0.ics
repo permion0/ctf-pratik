@@ -2459,22 +2459,22 @@ LOCATION:EKU
 DESCRIPTION:Tıbbi Biyoloji\, Halide Sema Bolkent
 END:VEVENT
 BEGIN:VEVENT
-UID:df4cd7a5ad0031c3@ctf-pratik
+UID:66e891cbc93cbae2@ctf-pratik
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Istanbul:20261229T104000
 DTEND;TZID=Europe/Istanbul:20261229T112000
-SUMMARY:Tıp araştırmalarında simülasyon ve Dijital ikiz
+SUMMARY:Biyomateryaller - Biyouyumluluk
 LOCATION:EKU
-DESCRIPTION:Biyoistatistik ve Tıp Bilişimi\, Osman M. Uğurel
+DESCRIPTION:Biyofizik\, Alev Meltem Ercan
 END:VEVENT
 BEGIN:VEVENT
-UID:a2781b88fa13b505@ctf-pratik
+UID:379bf66f76cea334@ctf-pratik
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Istanbul:20261229T113000
 DTEND;TZID=Europe/Istanbul:20261229T121000
-SUMMARY:Çok disiplinli ve Disiplinler arası Araştırma
+SUMMARY:Hemoreoloji\, Amaçları\, Kanın Akışkanlık Özellikleri
 LOCATION:EKU
-DESCRIPTION:Biyoistatistik ve Tıp Bilişimi\, Osman M. Uğurel
+DESCRIPTION:Biyofizik\, Alev Meltem Ercan
 END:VEVENT
 BEGIN:VEVENT
 UID:92606ba40653964d@ctf-pratik
@@ -2486,22 +2486,22 @@ LOCATION:Çevrimiçi
 DESCRIPTION:Ortak Dersler Bölümü
 END:VEVENT
 BEGIN:VEVENT
-UID:1c0d14614151745f@ctf-pratik
+UID:924219c68cb67f93@ctf-pratik
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Istanbul:20261230T090000
 DTEND;TZID=Europe/Istanbul:20261230T094000
-SUMMARY:Biyomateryaller - Biyouyumluluk
+SUMMARY:Tıp araştırmalarında simülasyon ve Dijital ikiz
 LOCATION:EKU
-DESCRIPTION:Biyofizik\, Alev Meltem Ercan
+DESCRIPTION:Biyoistatistik ve Tıp Bilişimi\, Osman M. Uğurel
 END:VEVENT
 BEGIN:VEVENT
-UID:c3d14f66cd4265b2@ctf-pratik
+UID:8adeea95eee77f9b@ctf-pratik
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Istanbul:20261230T095000
 DTEND;TZID=Europe/Istanbul:20261230T103000
-SUMMARY:Hemoreoloji\, Amaçları\, Kanın Akışkanlık Özellikleri
+SUMMARY:Çok disiplinli ve Disiplinler arası Araştırma
 LOCATION:EKU
-DESCRIPTION:Biyofizik\, Alev Meltem Ercan
+DESCRIPTION:Biyoistatistik ve Tıp Bilişimi\, Osman M. Uğurel
 END:VEVENT
 BEGIN:VEVENT
 UID:6a2896b15263aabf@ctf-pratik
