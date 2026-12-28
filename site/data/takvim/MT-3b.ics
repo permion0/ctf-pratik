@@ -5450,15 +5450,6 @@ LOCATION:Temel Bilimler B Blok 2. kat
 DESCRIPTION:Grup 3b. Alt grup ve saat\, bölüm listesi yayınlanınca belli olur
 END:VEVENT
 BEGIN:VEVENT
-UID:9a52ad9303fbacf1@ctf-pratik
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Istanbul:20270104T133000
-DTEND;TZID=Europe/Istanbul:20270104T143000
-SUMMARY:Tıbbi Biyoloji pratiği
-LOCATION:Temel Bilimler B Blok 2. kat\, Tıbbi Biyoloji uygulama salonu
-DESCRIPTION:Grup 3b. Tahmini saat
-END:VEVENT
-BEGIN:VEVENT
 UID:c2163b3d12bac0dd@ctf-pratik
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Istanbul:20270209T133000
@@ -5678,6 +5669,15 @@ DTSTART;TZID=Europe/Istanbul:20270527T133000
 DTEND;TZID=Europe/Istanbul:20270527T143000
 SUMMARY:Patoloji pratiği
 DESCRIPTION:Grup 3b. Bu sefer önce 3b girer (tahmini)
+END:VEVENT
+BEGIN:VEVENT
+UID:2b086b5b7011012b@ctf-pratik
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Istanbul:20261231T133000
+DTEND;TZID=Europe/Istanbul:20261231T143000
+SUMMARY:Tıbbi Biyoloji pratiği
+LOCATION:Tıbbi Biyoloji Pratik Lab.
+DESCRIPTION:Grup 3b. Temsilci duyurusu\; bitiş saati belli değil. 4. pratik: tam kandan mononükleer hücre izolasyonu. Yanında 2 çift eldiven getir. 4 Ocak'tan alındı
 END:VEVENT
 BEGIN:VEVENT
 UID:16019a2b4c9e2f31@ctf-pratik

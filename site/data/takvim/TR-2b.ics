@@ -5520,8 +5520,8 @@ DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Istanbul:20261229T133000
 DTEND;TZID=Europe/Istanbul:20261229T143000
 SUMMARY:Tıbbi Biyoloji pratiği
-LOCATION:Temel Bilimler B Blok 2. kat\, Tıbbi Biyoloji uygulama salonu
-DESCRIPTION:Grup 2b. Tahmini saat
+LOCATION:Biyokimya Pratik Lab.
+DESCRIPTION:Grup 2b. Temsilci duyurusu\; bitiş saati belli değil. 4. pratik: tam kandan mononükleer hücre izolasyonu. Yanında 2 çift eldiven getir. Yer değişti: Biyokimya pratik laboratuvarı (4a ile birlikte)
 END:VEVENT
 BEGIN:VEVENT
 UID:6d422347e6d464ef@ctf-pratik
