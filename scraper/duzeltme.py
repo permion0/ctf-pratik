@@ -48,7 +48,7 @@ def dosya_oku():
              'yer': d.get('yer', ''), 'durum': d.get('durum') or 'değişti', 'not': d.get('not', ''), 'kaynak': 'depo'}
         if x['program'].lower() == 'hepsi':
             x['program'] = 'hepsi'
-        for k in ('abd', 'hoca', 'tur', 'duyuru'):
+        for k in ('abd', 'hoca', 'tur', 'duyuru', 'tasindi'):  # tasindi: iptal edilen pratik bu tarihe alındı
             if d.get(k):
                 x[k] = d[k]
         out.append(x)

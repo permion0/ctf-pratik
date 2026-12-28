@@ -146,11 +146,12 @@ function pratikler(gun) {
     let p = out.find(x => x.ders.toLocaleLowerCase('tr') === d.ders.toLocaleLowerCase('tr'));
     const dg = p?.grup || g;
     if (d.grup !== 'hepsi' && d.grup !== dg && d.grup !== dg[0]) continue;
-    if (!p && (d.durum === 'ek' || d.durum === 'değişti')) { p = { ders: d.ders, kaynak: 'Temsilci' }; out.push(p); }
+    if (!p && (d.durum === 'ek' || d.durum === 'değişti')) { p = { ders: d.ders, kaynak: 'Temsilci', kurul: (VERI.pratik?.kurullar || []).find(k => k.gunler.some(x => x.tarih === gun))?.kurul }; out.push(p); }  // kurul: Pratiklerim'de doğru kurulun altında sayılsın
     if (!p) continue;
     if (d.bas) { p.bas = d.bas; p.bit = d.bit || saatEkle(d.bas, kural(p.ders).sure || 60); p.bitTahmini = !d.bit; p.saatKaynak = 'Temsilci'; p.tahmini = false; p.siraNotu = ''; }
     if (d.yer) p.yer = d.yer;
     if (d.durum === 'iptal') p.iptal = true;
+    if (d.tasindi) p.tasindi = d.tasindi;  // başka güne alındı: o günde gösterilir ama Pratiklerim'de sayılmaz
     if (d.not) p.not = d.not;
     p.duzeltildi = true;
   }
@@ -369,6 +370,7 @@ function gorPratik() {
   for (const k of VERI.pratik?.kurullar || []) for (const s of k.gunler) tum.add(s.tarih);
   for (const o of durum.benim) tum.add(o.tarih);
   for (const t of [...tum].sort()) for (const p of pratikler(t)) {
+    if (p.tasindi) continue;
     const a = `${p.kurul || ''}|${p.ders}`;
     (gruplu[a] = gruplu[a] || []).push({ ...p, tarih: t });
   }

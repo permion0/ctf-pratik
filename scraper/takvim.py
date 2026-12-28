@@ -164,6 +164,16 @@ def grup_olaylari(veri, program, grup, damga, kesinler=None, bolum=None):
                     if d.get('not'):
                         aciklama += f". {d['not']}"
                 out += _olay(_uid(program, grup, g['tarih'], ders), g['tarih'], bas, bit, f'{ders} pratiği', yer, aciklama, damga)
+    # tabloda bu gruba yazılmamış ama temsilcinin eklediği pratikler (başka günden alınan, telafi)
+    for d in pdz:
+        if d['durum'] != 'ek' or not d.get('bas') or d['grup'] not in ('hepsi', grup, grup[0]):
+            continue
+        uid = _uid(program, grup, d['tarih'], d['ders'])
+        if f'UID:{uid}@ctf-pratik' in out:
+            continue
+        yer = d.get('yer') or ((veri.get('kurallar') or {}).get(d['ders']) or {}).get('yer') or PRATIK_YER.get(d['ders'], '')
+        aciklama = f'Grup {grup}. Temsilci duyurusu' + ('' if d.get('bit') else '; bitiş saati belli değil') + (f". {d['not']}" if d.get('not') else '')
+        out += _olay(uid, d['tarih'], d['bas'], d.get('bit') or _ekle(d['bas'], 60), f"{d['ders']} pratiği", yer, aciklama, damga)
     out += sinav_olaylari(veri, program, damga)
     return out
 
